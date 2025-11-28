@@ -1,0 +1,65 @@
+ /* style.css */
+body {
+  background-color: black;
+  color: whitesmoke;
+  font-family: "Bitcount Grid Single", system-ui;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 800px;
+  margin: 0;
+}
+
+button {
+  background-color: red;
+  color: whitesmoke;
+  font-family: "Bitcount Grid Single", system-ui;
+  border: none;
+  padding: 10px 20px;
+  margin: 5px;
+  cursor: pointer;
+  border-radius: 5px;
+  transition: background-color 0.3s;
+}
+
+button:hover {
+  background-color: darkred;
+}
+
+.passo {
+  display: none;
+}
+
+.passo.ativo {
+  display: block;
+}
+
+main {
+  text-align: center;
+  max-width: 90%;
+}
+
+img {
+  max-width: 90%;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+/* Indicadores de dificuldade */
+.dificuldade {
+  display: inline-block;
+  margin-left: 10px;
+}
+
+.dificuldade-ponto {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background-color: #333;
+  margin: 0 2px;
+}
+
+.dificuldade-ponto.ativa {
+  background-color: red;
+}
